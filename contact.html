@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us | SwiftKey Cuts — Key Cutting & Mobile Service</title>
+  <meta name="description" content="Contact SwiftKey Cuts for key cutting, smart fob programming, and mobile locksmith services. Call, WhatsApp, email, or book an appointment online." />
+  <link rel="icon" href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f511.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    :root{
+      --primary:#5b8cff;
+      --primary-2:#7c4dff;
+      --dark:#0f172a;
+      --muted:#64748b;
+      --light:#f8fafc;
+      --accent:#22d3ee;
+      --success:#22c55e;
+      --gradient: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+    }
+     html,body{
+        overflow-x: hidden;
+    }
+    html,body{font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans","Apple Color Emoji","Segoe UI Emoji"; color:#0b1220; background:#ffffff; scroll-behavior:smooth}
+    a{text-decoration:none}
+    .text-gradient{background:var(--gradient); -webkit-background-clip:text; background-clip:text; color:transparent}
+    .btn-gradient{background:var(--gradient); color:#fff; border:0; box-shadow:0 10px 25px rgba(91,140,255,.3)}
+    .btn-gradient:hover{filter:brightness(.95); color:#fff}
+    .btn-ghost{border:2px solid rgba(255,255,255,.6); color:#fff; backdrop-filter: blur(8px)}
+    .shadow-soft{box-shadow: 0 10px 30px rgba(15,23,42,.08)}
+    .rounded-20{border-radius:20px}
+    .badge-soft{background:rgba(34,211,238,.12); color:#0e7490; border:1px solid rgba(34,211,238,.22)}
+    .section{padding:80px 0}
+    .section-sm{padding:50px 0}
+    .navbar-blur{backdrop-filter:saturate(180%) blur(10px); background:rgba(255,255,255,.75) !important; box-shadow:0 10px 30px rgba(15,23,42,.08)}
+    .icon-pill{width:56px; height:56px; display:grid; place-items:center; border-radius:14px; background:rgba(91,140,255,.12); color:var(--primary)}
+    .hero{position:relative; min-height:70vh; display:flex; align-items:center; background:
+      radial-gradient(1000px 600px at 80% 20%, rgba(124,77,255,.14), transparent 60%),
+      radial-gradient(800px 400px at 0% 100%, rgba(91,140,255,.18), transparent 60%),
+      url('https://images.unsplash.com/photo-1604881991720-f91add269bed?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat;
+      color:#fff;
+    }
+    .hero-overlay{position:absolute; inset:0; background:linear-gradient(180deg, rgba(15,23,42,.75), rgba(15,23,42,.45))}
+    .hero-content{position:relative; z-index:2}
+    .contact-tile{background:#fff; border:1px solid rgba(15,23,42,.06)}
+    .glass{background:rgba(255,255,255,.75); backdrop-filter: blur(8px); border:1px solid rgba(255,255,255,.5)}
+    .footer{background:#0b1020; color:#cbd5e1}
+    .footer a{color:#cbd5e1}
+    .fixed-actions{position:fixed; right:18px; bottom:18px; display:flex; flex-direction:column; gap:12px; z-index:1040}
+    .fab{width:56px; height:56px; border-radius:50%; display:grid; place-items:center; color:#fff; box-shadow:0 10px 25px rgba(0,0,0,.18)}
+    .fab.whatsapp{background:#25d366}
+    .fab.top{background:var(--primary); display:none}
+    .form-control, .form-select{border-radius:12px}
+    .form-control:focus, .form-select:focus{border-color:var(--primary); box-shadow:0 0 0 .2rem rgba(91,140,255,.2)}
+    .list-check li{position:relative; padding-left:26px}
+    .list-check li::before{content:"✓"; position:absolute; left:0; color:var(--success); font-weight:700}
+    /* 450px media queries */
+    @media (max-width: 450px){
+      .hero{min-height:60vh}
+      .hero h1{font-size:1.9rem; line-height:1.15}
+      .hero p.lead{font-size:1rem}
+      .section{padding:60px 0}
+      .icon-pill{width:50px; height:50px}
+      .rounded-20{border-radius:16px}
+      .fab{width:52px;height:52px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-blur">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html#home">
+        <span class="icon-pill"><i class="bi bi-key-fill"></i></span>
+        <strong>SwiftKey Cuts</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-1"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#process">Process</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-sm btn-gradient rounded-5 px-3" href="tel:+1234567890"><i class="bi bi-telephone-outbound me-1"></i> Call 24/7</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <span class="badge badge-soft rounded-5 px-3 py-2 mb-3">We're here to help</span>
+          <h1 class="display-5 fw-bold mb-2">Contact <span class="text-gradient">SwiftKey Cuts</span></h1>
+          <p class="lead mb-4">Call, chat, or book a mobile visit. Fast responses from friendly experts.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="tel:+1234567890" class="btn btn-ghost btn-lg rounded-5 px-4"><i class="bi bi-telephone-outbound me-2"></i>Call Now</a>
+            <a href="#book" class="btn btn-gradient btn-lg rounded-5 px-4"><i class="bi bi-calendar2-check me-2"></i>Book Service</a>
+          </div>
+        </div>
+        <div class="col-lg-4 mt-4 mt-lg-0" data-aos="zoom-in" data-aos-delay="120">
+          <div class="glass rounded-20 p-4 shadow-soft">
+            <h6 class="mb-3">Quick Contacts</h6>
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <div><i class="bi bi-telephone text-primary me-2"></i><a href="tel:+1234567890" class="link-dark">+1 (234) 567‑890</a></div>
+              <button class="btn btn-sm btn-outline-secondary copy-btn" data-copy="+1234567890"><i class="bi bi-clipboard"></i></button>
+            </div>
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <div><i class="bi bi-whatsapp text-success me-2"></i><a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="link-dark">WhatsApp Chat</a></div>
+              <i class="bi bi-box-arrow-up-right text-muted"></i>
+            </div>
+            <div class="d-flex align-items-center justify-content-between">
+              <div><i class="bi bi-envelope text-primary me-2"></i><a href="mailto:hello@swiftkeycuts.com" class="link-dark">hello@swiftkeycuts.com</a></div>
+              <button class="btn btn-sm btn-outline-secondary copy-btn" data-copy="hello@swiftkeycuts.com"><i class="bi bi-clipboard"></i></button>
+            </div>
+            <hr class="my-3" />
+            <div class="d-flex align-items-center gap-2 text-muted small">
+              <i class="bi bi-clock-history"></i>
+              Typical response: 5–15 minutes during business hours
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <svg width="100%" height="90" viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path d="M0,32L60,37.3C120,43,240,53,360,59.3C480,64,600,64,720,58.7C840,53,960,43,1080,37.3C1200,32,1320,32,1380,32L1440,32L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z" fill="#fff"></path>
+    </svg>
+  </header>
+
+  <!-- Contact Channels -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="badge badge-soft rounded-5 px-3 py-2">Choose a channel</span>
+        <h2 class="mt-3">Talk to a human, fast</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up">
+          <div class="p-4 rounded-20 shadow-soft contact-tile h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-telephone-inbound-fill"></i></div>
+            <h6>Call Us</h6>
+            <p class="text-muted small mb-3">Immediate help, quotes, and scheduling.</p>
+            <a href="tel:+1234567890" class="btn btn-outline-primary rounded-5 w-100">+1 (234) 567‑890</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+          <div class="p-4 rounded-20 shadow-soft contact-tile h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-whatsapp"></i></div>
+            <h6>WhatsApp</h6>
+            <p class="text-muted small mb-3">Share photos of your key or lock for faster quoting.</p>
+            <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="btn btn-outline-success rounded-5 w-100">Start Chat</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="p-4 rounded-20 shadow-soft contact-tile h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-envelope-paper-fill"></i></div>
+            <h6>Email</h6>
+            <p class="text-muted small mb-3">Detailed requests and documents.</p>
+            <a href="mailto:hello@swiftkeycuts.com" class="btn btn-outline-secondary rounded-5 w-100">hello@swiftkeycuts.com</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+          <div class="p-4 rounded-20 shadow-soft contact-tile h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-lightning-charge-fill"></i></div>
+            <h6>Emergency 24/7</h6>
+            <p class="text-muted small mb-3">Locked out or lost all keys? We can help now.</p>
+            <a href="tel:+1234567890" class="btn btn-gradient rounded-5 w-100">Emergency Line</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Book a Mobile Service -->
+  <section id="book" class="section bg-light">
+    <div class="container">
+      <div class="row g-5 align-items-stretch">
+        <div class="col-lg-7" data-aos="fade-right">
+          <div class="card rounded-20 shadow-soft h-100">
+            <div class="card-body p-4">
+              <h4 class="mb-1">Book a Mobile Service</h4>
+              <p class="text-muted mb-4">Tell us what you need and your location. We’ll confirm the time and price.</p>
+              <form id="bookForm" class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Service Type</label>
+                  <select class="form-select" required>
+                    <option value="">Select...</option>
+                    <option>House Key Duplication</option>
+                    <option>Car Key Cutting</option>
+                    <option>Smart Key / Fob Programming</option>
+                    <option>High‑Security / Laser Cut</option>
+                    <option>Rekey / Master Keying</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Preferred Date & Time</label>
+                  <input type="datetime-local" class="form-control" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Service Address</label>
+                  <input type="text" class="form-control" placeholder="Street, City, ZIP" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Your Name</label>
+                  <input type="text" class="form-control" placeholder="Jane Smith" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Phone</label>
+                  <input type="tel" class="form-control" placeholder="+1 (___) ___‑____" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Notes</label>
+                  <textarea class="form-control" rows="3" placeholder="Vehicle make/model, key profile, or any details"></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="d-flex gap-3 flex-wrap">
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="contactPref" id="prefCall" checked>
+                      <label class="form-check-label" for="prefCall">Prefer Call</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="contactPref" id="prefText">
+                      <label class="form-check-label" for="prefText">Prefer Text</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="contactPref" id="prefWhatsApp">
+                      <label class="form-check-label" for="prefWhatsApp">WhatsApp</label>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 d-grid">
+                  <button class="btn btn-gradient rounded-5 py-2" type="submit"><i class="bi bi-send me-1"></i>Request Booking</button>
+                </div>
+                <div id="bookAlert" class="alert alert-success d-none rounded-3 mb-0" role="alert">
+                  Thanks! Your request is received. We’ll confirm shortly.
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5" data-aos="fade-left">
+          <div class="p-4 rounded-20 h-100 shadow-soft" style="background:#fff">
+            <h5>What to expect</h5>
+            <ul class="text-muted list-check">
+              <li class="mb-2">Clear quote and ETA confirmation</li>
+              <li class="mb-2">Mobile tech arrives with pro equipment</li>
+              <li class="mb-2">On‑site cutting and programming</li>
+              <li class="mb-2">Testing + workmanship warranty</li>
+            </ul>
+            <hr />
+            <h6 class="mb-2">Coverage</h6>
+            <p class="text-muted small mb-3">Metro and nearby suburbs. Same‑day service most days.</p>
+            <div class="ratio ratio-16x9 rounded-20 overflow-hidden shadow-soft">
+              <iframe title="Coverage Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31514.93004641023!2d-122.432!3d37.76!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ1JzM2LjAiTiAxMjLCsDI1JzQzLjIiVw!5e0!3m2!1sen!2sus!4v1610000000000" style="border:0" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="mt-3">
+              <a href="tel:+1234567890" class="btn btn-outline-primary rounded-5 me-2"><i class="bi bi-telephone me-1"></i>Call</a>
+              <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="btn btn-outline-success rounded-5"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- General Enquiry + Location -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="card rounded-20 shadow-soft">
+            <div class="card-body p-4">
+              <h4 class="mb-1">General Enquiry</h4>
+              <p class="text-muted mb-4">Ask about capabilities, pricing, partnerships, or anything else.</p>
+              <form id="enquiryForm" class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Name</label>
+                  <input type="text" class="form-control" placeholder="Alex Johnson" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" placeholder="you@example.com" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Phone</label>
+                  <input type="tel" class="form-control" placeholder="+1 (___) ___‑____" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Topic</label>
+                  <select class="form-select" required>
+                    <option value="">Choose...</option>
+                    <option>Service Question</option>
+                    <option>Quote Request</option>
+                    <option>Partnership</option>
+                    <option>Billing</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" rows="4" placeholder="How can we help?" required></textarea>
+                </div>
+                <div class="col-12 d-grid">
+                  <button class="btn btn-gradient rounded-5 py-2" type="submit"><i class="bi bi-envelope-paper me-1"></i>Send Message</button>
+                </div>
+                <div id="enquiryAlert" class="alert alert-success d-none rounded-3 mb-0" role="alert">
+                  Message sent! We’ll reply ASAP.
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="p-4 rounded-20 shadow-soft" style="background:#fff">
+            <h4 class="mb-1">Location & Hours</h4>
+            <p class="text-muted mb-3">Visit our workshop or request a mobile technician.</p>
+            <ul class="list-unstyled text-muted">
+              <li class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>123 Key Street, Metro City</li>
+              <li class="mb-2"><i class="bi bi-clock text-primary me-2"></i>Mon–Sun: 7:00–22:00 • Emergency 24/7</li>
+              <li class="mb-2"><i class="bi bi-shield-check text-primary me-2"></i>Licensed • Insured</li>
+            </ul>
+            <div class="ratio ratio-16x9 rounded-20 overflow-hidden shadow-soft mb-3">
+              <iframe title="Workshop Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31514.93004641023!2d-122.432!3d37.76!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ1JzM2LjAiTiAxMjLCsDI1JzQzLjIiVw!5e0!3m2!1sen!2sus!4v1610000000000" style="border:0" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="d-flex gap-2">
+              <a class="btn btn-outline-primary rounded-5" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=123%20Key%20Street%2C%20Metro%20City"><i class="bi bi-sign-turn-right me-1"></i>Get Directions</a>
+              <a class="btn btn-outline-secondary rounded-5" href="mailto:hello@swiftkeycuts.com"><i class="bi bi-envelope me-1"></i>Email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ (Contact & Scheduling) -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="badge badge-soft rounded-5 px-3 py-2">FAQ</span>
+        <h2 class="mt-3">Contact & Scheduling</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <div class="accordion rounded-20 shadow-soft" id="faq">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">How quickly can you come out?</button>
+              </h2>
+              <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                <div class="accordion-body">Same‑day in most cases. Emergency calls are prioritized and typically handled within 30–60 minutes, traffic permitting.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Do you charge a call‑out fee?</button>
+              </h2>
+              <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body">Within our core service area, there’s no separate call‑out fee. For distant locations, a small travel fee may apply and is quoted upfront.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">What info helps you quote faster?</button>
+              </h2>
+              <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body">Photos of the key or lock, vehicle make/model/year, and your location. On WhatsApp, send close‑ups in good light.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Is there a warranty?</button>
+              </h2>
+              <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body">Yes. All cutting and programming include a workmanship warranty. We’ll fix any fitment or functionality issues promptly.</div>
+              </div>
+            </div>
+          </div>
+          <p class="text-center text-muted small mt-3">Didn’t find your answer? <a href="#book">Book now</a> or <a href="mailto:hello@swiftkeycuts.com">email us</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="background:var(--gradient); color:#fff">
+    <div class="container" data-aos="zoom-in">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h2 class="mb-2">Need help right now?</h2>
+          <p class="mb-0 opacity-90">Locked out or lost keys? We have technicians on standby 24/7.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+          <a href="tel:+1234567890" class="btn btn-light rounded-5 me-2"><i class="bi bi-telephone me-1"></i>Call</a>
+          <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="btn btn-outline-light rounded-5"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer section-sm">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="icon-pill"><i class="bi bi-key-fill"></i></span>
+            <strong>SwiftKey Cuts</strong>
+          </div>
+          <p class="text">Precision key cutting, smart fob programming, and dependable service at your door.</p>
+          <div class="d-flex gap-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook fs-4"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram fs-4"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok fs-4"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube fs-4"></i></a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled text-muted">
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Hours</h6>
+          <p class="text mb-1">Mon–Sun: 7:00–22:00</p>
+          <p class="text">Emergency: 24/7</p>
+          <small class="text">© <span id="year"></span> SwiftKey Cuts. All rights reserved.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="fixed-actions">
+    <a class="fab whatsapp" href="https://wa.me/6361976949" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp fs-3"></i></a>
+    <button id="toTop" class="fab top border-0" aria-label="Back to top"><i class="bi bi-arrow-up fs-4"></i></button>
+  </div>
+
+  <!-- Toast for copy -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+    <div id="copyToast" class="toast align-items-center text-bg-dark border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">
+          Copied to clipboard.
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    // AOS
+    AOS.init({ once: true, duration: 700, easing: 'ease-out-cubic' });
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Back to top visibility
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', () => {
+      toTop.style.display = window.scrollY > 300 ? 'grid' : 'none';
+    });
+    toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Smooth scroll for internal anchors on this page
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth', block:'start'});
+          const navbar = document.querySelector('.navbar-collapse');
+          if(navbar && navbar.classList.contains('show')) new bootstrap.Collapse(navbar).toggle();
+        }
+      });
+    });
+
+    // Simple form handlers (demo)
+    function attachSubmit(formId, alertId){
+      const form = document.getElementById(formId);
+      const alert = document.getElementById(alertId);
+      if(!form) return;
+      form.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        alert.classList.remove('d-none');
+        setTimeout(()=>alert.classList.add('d-none'), 3500);
+        form.reset();
+      });
+    }
+    attachSubmit('bookForm','bookAlert');
+    attachSubmit('enquiryForm','enquiryAlert');
+
+    // Copy to clipboard with toast
+    const toast = new bootstrap.Toast(document.getElementById('copyToast'), { delay: 1500 });
+    document.querySelectorAll('.copy-btn').forEach(btn=>{
+      btn.addEventListener('click', async ()=>{
+        const text = btn.getAttribute('data-copy');
+        try{
+          await navigator.clipboard.writeText(text);
+          toast.show();
+        }catch(e){
+          // Fallback
+          const temp = document.createElement('input');
+          temp.value = text;
+          document.body.appendChild(temp);
+          temp.select(); document.execCommand('copy'); document.body.removeChild(temp);
+          toast.show();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

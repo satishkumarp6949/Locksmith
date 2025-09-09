@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us | SwiftKey Cuts — Key Cutting & Smart Fob Experts</title>
+  <meta name="description" content="Learn about SwiftKey Cuts — our story, mission, values, team, certifications, and the advanced technology behind our precise key cutting and programming." />
+  <link rel="icon" href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f511.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    :root{
+      --primary:#5b8cff;
+      --primary-2:#7c4dff;
+      --dark:#0f172a;
+      --muted:#64748b;
+      --light:#f8fafc;
+      --accent:#22d3ee;
+      --success:#22c55e;
+      --gradient: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+    }
+     html,body{
+        overflow-x: hidden;
+    }
+    html,body{font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans","Apple Color Emoji","Segoe UI Emoji"; color:#0b1220; background:#ffffff; scroll-behavior:smooth}
+    a{text-decoration:none}
+    .text-gradient{background:var(--gradient); -webkit-background-clip:text; background-clip:text; color:transparent}
+    .btn-gradient{background:var(--gradient); color:#fff; border:0; box-shadow:0 10px 25px rgba(91,140,255,.3)}
+    .btn-gradient:hover{filter:brightness(.95); color:#fff}
+    .shadow-soft{box-shadow: 0 10px 30px rgba(15,23,42,.08)}
+    .rounded-20{border-radius:20px}
+    .badge-soft{background:rgba(34,211,238,.12); color:#0e7490; border:1px solid rgba(34,211,238,.22)}
+    .section{padding:80px 0}
+    .section-sm{padding:50px 0}
+    .navbar-blur{backdrop-filter:saturate(180%) blur(10px); background:rgba(255,255,255,.75) !important; box-shadow:0 10px 30px rgba(15,23,42,.08)}
+    .icon-pill{width:56px; height:56px; display:grid; place-items:center; border-radius:14px; background:rgba(91,140,255,.12); color:var(--primary)}
+    .hero{position:relative; min-height:70vh; display:flex; align-items:center; background:
+      radial-gradient(1000px 600px at 80% 20%, rgba(124,77,255,.12), transparent 60%),
+      radial-gradient(800px 400px at 0% 100%, rgba(91,140,255,.16), transparent 60%),
+      url('images/lock.jpeg') center/cover no-repeat;
+      color:#fff;
+    }
+    .hero-overlay{position:absolute; inset:0; background:linear-gradient(180deg, rgba(15,23,42,.72), rgba(15,23,42,.45))}
+    .hero-content{position:relative; z-index:2}
+    .breadcrumb a{color:#e2e8f0}
+    .stat-tile{background:#fff; border:1px solid rgba(15,23,42,.06); border-radius:16px; padding:20px}
+    .stat-number{font-size:34px; font-weight:800}
+    .timeline{position:relative; padding-left:24px}
+    .timeline::before{content:''; position:absolute; left:8px; top:0; bottom:0; width:2px; background:linear-gradient(180deg, rgba(91,140,255,.35), rgba(124,77,255,.35))}
+    .timeline-item{position:relative; margin-bottom:22px}
+    .timeline-item::marker{content:''}
+    .timeline-dot{position:absolute; left:-2px; top:6px; width:14px; height:14px; border-radius:50%; background:var(--primary); box-shadow:0 0 0 4px rgba(91,140,255,.2)}
+    .values-card{border:1px solid rgba(15,23,42,.06); background:#fff}
+    .team-card img{object-fit:cover; height:230px}
+    .badge-trust{background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.22); color:#fff}
+    .footer{background:#0b1020; color:#cbd5e1}
+    .footer a{color:#cbd5e1}
+    .fixed-actions{position:fixed; right:18px; bottom:18px; display:flex; flex-direction:column; gap:12px; z-index:1040}
+    .fab{width:56px; height:56px; border-radius:50%; display:grid; place-items:center; color:#fff; box-shadow:0 10px 25px rgba(0,0,0,.18)}
+    .fab.whatsapp{background:#25d366}
+    .fab.top{background:var(--primary); display:none}
+    /* 450px media queries */
+    @media (max-width: 450px){
+      .hero{min-height:60vh}
+      .hero h1{font-size:1.9rem; line-height:1.15}
+      .hero p.lead{font-size:1rem}
+      .section{padding:60px 0}
+      .stat-number{font-size:28px}
+      .icon-pill{width:50px;height:50px}
+      .rounded-20{border-radius:16px}
+      .fab{width:52px;height:52px}
+      .team-card img{height:190px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav id="nav" class="navbar navbar-expand-lg fixed-top navbar-blur">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html#home">
+        <span class="icon-pill"><i class="bi bi-key-fill"></i></span>
+        <strong>SwiftKey Cuts</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-1"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#process">Process</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-sm btn-gradient rounded-5 px-3" href="tel:+1234567890"><i class="bi bi-telephone-outbound me-1"></i> Call 24/7</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <span class="badge badge-trust rounded-5 px-3 py-2 mb-3"><i class="bi bi-award me-1 text-warning"></i> Certified • Insured • Trusted</span>
+          <h1 class="display-5 fw-bold mb-2">About <span class="text-gradient">SwiftKey Cuts</span></h1>
+          <p class="lead mb-3">Crafting precise keys and secure access solutions with modern tech and a human touch.</p>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html#home">Home</a></li>
+              <li class="breadcrumb-item active text-white-50" aria-current="page">About</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <svg width="100%" height="90" viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path d="M0,32L60,37.3C120,43,240,53,360,59.3C480,64,600,64,720,58.7C840,53,960,43,1080,37.3C1200,32,1320,32,1380,32L1440,32L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z" fill="#fff"></path>
+    </svg>
+  </header>
+
+  <!-- Stats -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-6 col-md-3" data-aos="zoom-in">
+          <div class="stat-tile text-center">
+            <div class="stat-number count-up" data-target="10">0</div>
+            <div class="text-muted">Years in Business</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="50">
+          <div class="stat-tile text-center">
+            <div class="stat-number count-up" data-target="50000">0</div>
+            <div class="text-muted">Keys Cut</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-tile text-center">
+            <div class="stat-number count-up" data-target="98">0</div>
+            <div class="text-muted">Customer Satisfaction</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="150">
+          <div class="stat-tile text-center">
+            <div class="stat-number count-up" data-target="4">0</div>
+            <div class="text-muted">Mobile Vans</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Values -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="badge badge-soft rounded-5 px-3 py-2">Our Mission</span>
+        <h2 class="mt-3">Secure access, simplified</h2>
+        <p class="text-muted mb-0">We deliver precise key cutting, reliable programming, and clear communication — every time.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up">
+          <div class="p-4 rounded-20 shadow-soft values-card h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-precision-aim"></i></div>
+            <h6>Precision</h6>
+            <p class="text-muted small mb-0">Computerized machines and quality blanks for perfect fits.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+          <div class="p-4 rounded-20 shadow-soft values-card h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-chat-square-heart"></i></div>
+            <h6>Care</h6>
+            <p class="text-muted small mb-0">Friendly techs who explain options and stand by the work.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="p-4 rounded-20 shadow-soft values-card h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-lightning-charge"></i></div>
+            <h6>Speed</h6>
+            <p class="text-muted small mb-0">Same‑day availability and efficient on‑site service.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+          <div class="p-4 rounded-20 shadow-soft values-card h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-shield-lock"></i></div>
+            <h6>Security</h6>
+            <p class="text-muted small mb-0">Proper verification, privacy, and secure handling of data.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6" data-aos="fade-right">
+          <h2>Our Story</h2>
+          <p class="text-muted">We started with a simple idea: make key services easier, faster, and more transparent.</p>
+          <ul class="timeline list-unstyled">
+            <li class="timeline-item">
+              <span class="timeline-dot"></span>
+              <h6 class="mb-1">2015 — Founded</h6>
+              <p class="text-muted small mb-0">Opened a small workshop with one machine and a mobile van.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-dot"></span>
+              <h6 class="mb-1">2018 — Automotive Focus</h6>
+              <p class="text-muted small mb-0">Invested in diagnostic tools for transponder and smart keys.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-dot"></span>
+              <h6 class="mb-1">2021 — Expanded Fleet</h6>
+              <p class="text-muted small mb-0">Added 3 fully equipped mobile vans to meet demand.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-dot"></span>
+              <h6 class="mb-1">Today — Citywide Service</h6>
+              <p class="text-muted small mb-0">Supporting homeowners, dealerships, and property managers daily.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="rounded-20 overflow-hidden shadow-soft">
+            <img src="https://images.unsplash.com/photo-1516245834210-c4c142787335?q=80&w=1600&auto=format&fit=crop" alt="SwiftKey Cuts mobile workshop van" class="w-100" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Certifications & Partners -->
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5" data-aos="fade-right">
+          <h2>Certified, insured, and trusted</h2>
+          <p class="text-muted">We invest in training and partnerships so you can feel confident in the quality and security of our work.</p>
+          <ul class="text-muted list-unstyled">
+            <li class="mb-2"><i class="bi bi-patch-check text-success me-2"></i>Licensed & insured</li>
+            <li class="mb-2"><i class="bi bi-gear-wide-connected text-primary me-2"></i>Calibrated, computerized cutting</li>
+            <li class="mb-2"><i class="bi bi-shield-lock-fill text-primary me-2"></i>Verification & ethical service policies</li>
+          </ul>
+          <a href="index.html#contact" class="btn btn-gradient rounded-5">Request Credentials</a>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="row g-3">
+            <div class="col-6 col-md-4">
+              <div class="p-3 text-center rounded-20 shadow-soft">
+                <i class="bi bi-cpu-fill fs-1 text-primary"></i>
+                <div class="small text-muted mt-2">CNC Cutting</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="p-3 text-center rounded-20 shadow-soft">
+                <i class="bi bi-car-front-fill fs-1 text-primary"></i>
+                <div class="small text-muted mt-2">Automotive Pro</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="p-3 text-center rounded-20 shadow-soft">
+                <i class="bi bi-wifi fs-1 text-primary"></i>
+                <div class="small text-muted mt-2">Fob Programming</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="p-3 text-center rounded-20 shadow-soft">
+                <i class="bi bi-key-fill fs-1 text-primary"></i>
+                <div class="small text-muted mt-2">High‑Security</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="p-3 text-center rounded-20 shadow-soft">
+                <i class="bi bi-house-door-fill fs-1 text-primary"></i>
+                <div class="small text-muted mt-2">Residential</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="p-3 text-center rounded-20 shadow-soft">
+                <i class="bi bi-building-fill-gear fs-1 text-primary"></i>
+                <div class="small text-muted mt-2">Commercial</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipment & Technology -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="badge badge-soft rounded-5 px-3 py-2">Tech We Use</span>
+        <h2 class="mt-3">Equipment that makes a difference</h2>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+          <div class="card rounded-20 shadow-soft h-100">
+            <img src="images/laser.jpg" class="card-img-top" alt="Laser key cutting machine" />
+            <div class="card-body">
+              <h6>Laser & High‑Security Cutting</h6>
+              <p class="text-muted small mb-0">Precision‑milled cuts for modern European and automotive systems.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="50">
+          <div class="card rounded-20 shadow-soft h-100">
+            <img src="images/diag.webp" class="card-img-top" alt="Automotive key programming device" />
+            <div class="card-body">
+              <h6>Diagnostics & Programming</h6>
+              <p class="text-muted small mb-0">On‑board and OBD tools for transponders, remotes, and proximity fobs.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-12 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card rounded-20 shadow-soft h-100">
+            <img src="images/cutting.jpg" class="card-img-top" alt="Key blanks and profiles" />
+            <div class="card-body">
+              <h6>Premium Blanks & Profiles</h6>
+              <p class="text-muted small mb-0">Quality materials to reduce wear and ensure a smooth cylinder turn.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text small mt-3">Regular calibration and maintenance keep results consistent and accurate.</p>
+    </div>
+  </section>
+
+  <!-- Community & Sustainability -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="rounded-20 overflow-hidden shadow-soft">
+            <img src="images/metal.jpg" alt="Community support and recycling" class="w-100" />
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <h2>Community & Sustainability</h2>
+          <p class="text-muted">We support local initiatives and reduce waste through responsible practices.</p>
+          <ul class="text-muted">
+            <li class="mb-2"><i class="bi bi-recycle text-success me-2"></i>Metal scrap recycling for used blanks and keys</li>
+            <li class="mb-2"><i class="bi bi-people text-primary me-2"></i>Discounts for seniors, students, and veterans</li>
+            <li class="mb-2"><i class="bi bi-heart text-danger me-2"></i>Donations to neighborhood safety programs</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety & Compliance -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="badge badge-soft rounded-5 px-3 py-2">Safety First</span>
+        <h2 class="mt-3">Ethical, compliant, and secure</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up">
+          <div class="p-4 rounded-20 shadow-soft h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-person-badge"></i></div>
+            <h6>Verification</h6>
+            <p class="text-muted small mb-0">We verify ownership/authorization before service.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+          <div class="p-4 rounded-20 shadow-soft h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-shield-lock"></i></div>
+            <h6>Privacy</h6>
+            <p class="text-muted small mb-0">Customer data is handled securely and never shared improperly.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="p-4 rounded-20 shadow-soft h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-file-earmark-check"></i></div>
+            <h6>Documentation</h6>
+            <p class="text-muted small mb-0">Clear, written estimates and receipts for every job.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+          <div class="p-4 rounded-20 shadow-soft h-100">
+            <div class="icon-pill mb-3"><i class="bi bi-life-preserver"></i></div>
+            <h6>Warranty</h6>
+            <p class="text-muted small mb-0">Workmanship warranty on cuts, programming, and rekeys.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Careers CTA -->
+  <section class="section" style="background:var(--gradient); color:#fff">
+    <div class="container" data-aos="zoom-in">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h2 class="mb-2">Join the team</h2>
+          <p class="mb-0 opacity-90">We’re growing and looking for curious, customer‑first technicians.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+          <a href="#contact" class="btn btn-light rounded-5 me-2"><i class="bi bi-envelope-paper me-1"></i>Apply</a>
+          <a href="index.html#services" class="btn btn-outline-light rounded-5"><i class="bi bi-list-check me-1"></i>See Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Preview -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6" data-aos="fade-right">
+          <h2>Get in touch</h2>
+          <p class="text-muted">Have a question about our process, coverage, or capabilities?</p>
+          <ul class="list-unstyled text-muted">
+            <li class="mb-2"><i class="bi bi-telephone text-primary me-2"></i><a href="tel:+1234567890">+1 (234) 567‑890</a></li>
+            <li class="mb-2"><i class="bi bi-envelope text-primary me-2"></i><a href="mailto:hello@swiftkeycuts.com">hello@swiftkeycuts.com</a></li>
+            <li class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>123 Key Street, Metro City</li>
+          </ul>
+          <a href="index.html#contact" class="btn btn-gradient rounded-5">Full Contact Form</a>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="rounded-20 overflow-hidden shadow-soft ratio ratio-16x9">
+            <iframe title="Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31514.93004641023!2d-122.432!3d37.76!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ1JzM2LjAiTiAxMjLCsDI1JzQzLjIiVw!5e0!3m2!1sen!2sus!4v1610000000000" style="border:0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer section-sm">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="icon-pill"><i class="bi bi-key-fill"></i></span>
+            <strong>SwiftKey Cuts</strong>
+          </div>
+          <p class="text">Precision key cutting, smart fob programming, and dependable service at your door.</p>
+          <div class="d-flex gap-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook fs-4"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram fs-4"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok fs-4"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube fs-4"></i></a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <h6>Explore</h6>
+          <ul class="list-unstyled text-muted">
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="index.html#testimonials">Reviews</a></li>
+            <li><a href="#">About</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Hours</h6>
+          <p class="text mb-1">Mon–Sun: 7:00–22:00</p>
+          <p class="text">Emergency: 24/7</p>
+          <small class="text">© <span id="year"></span> SwiftKey Cuts. All rights reserved.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="fixed-actions">
+    <a class="fab whatsapp" href="https://wa.me/6361976949" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp fs-3"></i></a>
+    <button id="toTop" class="fab top border-0" aria-label="Back to top"><i class="bi bi-arrow-up fs-4"></i></button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    // AOS init
+    AOS.init({ once: true, duration: 700, easing: 'ease-out-cubic' });
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Back to top visibility
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', () => {
+      toTop.style.display = window.scrollY > 300 ? 'grid' : 'none';
+    });
+    toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Smooth scroll for internal anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth', block:'start'});
+          const navbar = document.querySelector('.navbar-collapse');
+          if(navbar && navbar.classList.contains('show')) new bootstrap.Collapse(navbar).toggle();
+        }
+      });
+    });
+
+    // Count-up animation
+    const counters = document.querySelectorAll('.count-up');
+    const observer = new IntersectionObserver((entries, obs)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          const el = entry.target;
+          const target = +el.getAttribute('data-target');
+          const duration = 1200;
+          const start = performance.now();
+          const startVal = 0;
+          const format = (n)=>{
+            if(target >= 1000 && el.getAttribute('data-target') !== '98') return n.toLocaleString();
+            return n;
+          };
+          const step = (now)=>{
+            const progress = Math.min((now - start) / duration, 1);
+            const ease = 1 - Math.pow(1 - progress, 3);
+            const value = Math.floor(startVal + (target - startVal) * ease);
+            el.textContent = format(value);
+            if(progress < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+          obs.unobserve(el);
+        }
+      });
+    }, { threshold: 0.4 });
+    counters.forEach(c=>observer.observe(c));
+  </script>
+</body>
+</html>
